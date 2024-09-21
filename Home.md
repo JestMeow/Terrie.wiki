@@ -1,3 +1,5 @@
+Skip to bottom if you're lazy to read all these.
+
 # Description
 Terrie is a script for Minecraft: Bedrock Edition for generating infinite terrain using 2 dimensional Perlin noise. This addon is only for fun and should not be taken seriously as it has a few major flaws.
 
