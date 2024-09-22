@@ -37,6 +37,12 @@ Usage:
 Starts the generation. Make sure you have set the seed before running this command.
 
 # Actually Running this Script (for lazy readers)
-1. write in chat, ```.seed <any number>```
-2. write in chat, ```.gen```
+1. write in chat,
+```
+.seed <any number>
+```
+2. write in chat,
+```
+.gen
+```
 3. Enjoy~
